@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "fast_trading",
+	"version": "${version}",
+	"name": "Fast Trading",
+	"description": "Reroll librarian trades toward a target enchanted book. Vanilla-style controls sit above the merchant window, and future-level trades can be previewed as grey locked rows inside the vanilla trade list.",
+	"authors": [
+		"XSDC"
+	],
+	"license": "MIT",
+	"icon": "assets/fast_trading/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.xsdc.fasttrading.FastTrading"
+		],
+		"client": [
+			"com.xsdc.fasttrading.client.FastTradingClient"
+		]
+	},
+	"mixins": [
+		"fast_trading.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

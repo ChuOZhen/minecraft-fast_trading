@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.xsdc.fasttrading.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "AbstractVillagerInvoker",
+    "MerchantMenuAccessor",
+    "MerchantMenuMixin",
+    "VillagerInvoker",
+    "VillagerMixin"
+  ],
+  "client": [
+    "client.AbstractContainerScreenAccessor",
+    "client.AbstractContainerScreenMixin",
+    "client.MerchantScreenAccessor",
+    "client.MerchantScreenMixin",
+    "client.ScrollableLayoutAccessor",
+    "client.ScreenListsAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
