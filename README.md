@@ -79,7 +79,7 @@ $env:JAVA_HOME = 'C:\Program Files\Java\jdk-25.0.3'
 .\gradlew.bat build --console=plain
 ```
 
-产物位于 `build/libs/fast_trading-0.1.0.jar`。本次交付的预构建 jar 已另存为 `dist/fast_trading-0.1.0.jar`。
+产物位于 `build/libs/fast_trading-0.1.0.jar`。
 
 ## 目录
 
